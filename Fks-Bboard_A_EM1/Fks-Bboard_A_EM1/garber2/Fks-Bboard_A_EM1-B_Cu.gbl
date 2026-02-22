@@ -1,0 +1,93 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,7.0.11+dfsg-1build4*%
+%TF.CreationDate,2026-02-09T01:55:52+09:00*%
+%TF.ProjectId,Fks-Bboard_A_EM1,466b732d-4262-46f6-9172-645f415f454d,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Copper,L2,Bot*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 7.0.11+dfsg-1build4) date 2026-02-09 01:55:52*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRoundRect*
+0 Rectangle with rounded corners*
+0 $1 Rounding radius*
+0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y pos of 4 corners*
+0 Add a 4 corners polygon primitive as box body*
+4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
+0 Add four circle primitives for the rounded corners*
+1,1,$1+$1,$2,$3*
+1,1,$1+$1,$4,$5*
+1,1,$1+$1,$6,$7*
+1,1,$1+$1,$8,$9*
+0 Add four rect primitives between the rounded corners*
+20,1,$1+$1,$2,$3,$4,$5,0*
+20,1,$1+$1,$4,$5,$6,$7,0*
+20,1,$1+$1,$6,$7,$8,$9,0*
+20,1,$1+$1,$8,$9,$2,$3,0*%
+%AMHorizOval*
+0 Thick line with rounded ends*
+0 $1 width*
+0 $2 $3 position (X,Y) of the first rounded end (center of the circle)*
+0 $4 $5 position (X,Y) of the second rounded end (center of the circle)*
+0 Add line between two ends*
+20,1,$1,$2,$3,$4,$5,0*
+0 Add two circle primitives to create the rounded ends*
+1,1,$1,$2,$3*
+1,1,$1,$4,$5*%
+G04 Aperture macros list end*
+%TA.AperFunction,ComponentPad*%
+%ADD10R,2.500000X2.500000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD11RoundRect,0.250000X-0.453213X-0.554728X0.236153X-0.676282X0.453213X0.554728X-0.236153X0.676282X0*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD12HorizOval,1.200000X-0.047753X-0.270822X0.047753X0.270822X0*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD13O,1.750000X1.200000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD14RoundRect,0.250000X0.625000X-0.350000X0.625000X0.350000X-0.625000X0.350000X-0.625000X-0.350000X0*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+%TO.P,RCYcon,1,Pin_1*%
+%TO.N,Net-(PAcon1-Pin_2)*%
+X148200000Y-78700000D03*
+%TD*%
+%TO.P,RCYcon1,1,Pin_1*%
+%TO.N,Net-(PAcon1-Pin_1)*%
+X139600000Y-75600000D03*
+%TD*%
+D11*
+%TO.P,PAcon3,1,Pin_1*%
+%TO.N,Net-(PAcon1-Pin_1)*%
+X159530384Y-94902704D03*
+D12*
+%TO.P,PAcon3,2,Pin_2*%
+%TO.N,Net-(PAcon1-Pin_2)*%
+X161500000Y-95250000D03*
+%TD*%
+D13*
+%TO.P,PAcon2,2,Pin_2*%
+%TO.N,Net-(PAcon1-Pin_2)*%
+X137000000Y-89700000D03*
+D14*
+%TO.P,PAcon2,1,Pin_1*%
+%TO.N,Net-(PAcon1-Pin_1)*%
+X137000000Y-91700000D03*
+%TD*%
+%TO.P,PAcon1,1,Pin_1*%
+%TO.N,Net-(PAcon1-Pin_1)*%
+X137000000Y-98600000D03*
+D13*
+%TO.P,PAcon1,2,Pin_2*%
+%TO.N,Net-(PAcon1-Pin_2)*%
+X137000000Y-96600000D03*
+%TD*%
+M02*
